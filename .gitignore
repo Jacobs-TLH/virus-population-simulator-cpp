@@ -1,0 +1,23 @@
+# CLion
+.idea/
+
+# Build folders
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Generated CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Archives
+*.zip
+
+# PDFs
+*.pdf
+
+# Executables
+*.exe
+*.out
